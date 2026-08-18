@@ -1,0 +1,144 @@
+/* Import a beautiful Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fafafa;
+}
+
+.hero {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto; 
+  padding: 80px 20px;
+  gap: 50px; 
+}
+
+
+.hero-content {
+  flex: 1; 
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #222;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+
+.hero-content h1 span {
+  color: #ffb703; 
+}
+
+.subheading {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px; /* Gives the beautiful pill shape */
+  transition: all 0.3s ease; /* Smooth hover effects */
+}
+
+.btn-primary {
+  background-color: #ffb703;
+  color: #000;
+  box-shadow: 0 8px 20px rgba(255, 183, 3, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #fb8500;
+  color: #fff;
+  transform: translateY(-3px); /* Lifts the button up on hover */
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #222;
+  border: 2px solid #222;
+}
+
+.btn-secondary:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+/* --- Right Column: Image Styling --- */
+.hero-image {
+  flex: 1; /* Takes up equal space */
+  display: flex;
+  justify-content: flex-end; /* Aligns image to the right */
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px; /* Soft, rounded corners on the image */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  
+  /* Adds a smooth, floating animation to the picture */
+  animation: floatImage 4s ease-in-out infinite; 
+}
+  /* Makes the footer links smoothly turn yellow when hovered over */
+  .footer-link {
+    transition: color 0.3s ease;
+  }
+  .footer-link:hover {
+    color: #ffc107 !important; 
+  }
+  .social-icon {
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+  .social-icon:hover {
+    color: #ffc107 !important;
+    transform: translateY(-3px); 
+
+@keyframes floatImage {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+
+@media (max-width: 850px) {
+  .hero {
+    flex-direction: column-reverse; 
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-buttons {
+    justify-content: center; 
+  }
+
+  .hero-image {
+    justify-content: center; 
+  }
+}
+  }
